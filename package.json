@@ -1,0 +1,26 @@
+{
+    "name": "site",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "dev": "astro dev",
+        "build": "astro build",
+        "preview": "astro preview"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devEngines": {
+        "packageManager": {
+            "name": "pnpm",
+            "version": "12.29.0",
+            "onFail": "download"
+        }
+    },
+    "packageManager": "pnpm@12.29.0",
+    "type": "module",
+    "dependencies": {
+        "astro": "^7.5.2"
+    }
+}
